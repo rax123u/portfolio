@@ -88,9 +88,9 @@ export const projects: Project[] = [
     description:
       "A website for Aerosiq Marketing Agency, a results-driven digital marketing firm, presenting its SEO, social media and lead generation services for real estate, restaurant, automotive and other businesses.",
         technologies: [
-      "React",        // confirm
-      "Vite",         // confirm
-      "Tailwind CSS", // confirm
+      "React",        
+      "Vite",         
+      "Tailwind CSS", 
       "JavaScript (ES6+)",
       "Responsive Design",
       "Technical SEO",
