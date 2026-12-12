@@ -81,23 +81,25 @@ export const projects: Project[] = [
     url: "https://realestate-rouge-two.vercel.app/",
   },
   {
-    id: "aurix",
+    id: "aerosiq",
     number: "04",
-    name: "AURIX",
-    category: "E-commerce / React / Full Stack API handling / Frontend Engineering  / Responsive UI / Advanced animations ",
+    name: "AEROSIQ",
+    category: "Marketing Agency Website / Frontend Engineering / Responsive UI / SEO",
     description:
-      "A modern Apple-inspired digital retail experience with product browsing, state management, API-driven product data, responsive UI, and polished interactions.",
-    technologies: [
-      "React",
-      "Vite",
-      "Redux Toolkit",
-      "Tailwind CSS",
-      "Framer Motion",
-      "DummyJSON API",
+      "A website for Aerosiq Marketing Agency, a results-driven digital marketing firm, presenting its SEO, social media and lead generation services for real estate, restaurant, automotive and other businesses.",
+        technologies: [
+      "React",        // confirm
+      "Vite",         // confirm
+      "Tailwind CSS", // confirm
+      "JavaScript (ES6+)",
+      "Responsive Design",
+      "Technical SEO",
+      "Open Graph Meta",
+      "Vercel",
     ],
-    image: "/projects/aurix.png",
-    imageAlt: "Editorial cover for AURIX, a dark product-grid composition",
-    url: "https://digital-retail-store.vercel.app/",
+    image: "/projects/aerosiq.png",
+    imageAlt: "Editorial cover for AeroSiq, a dark navy marketing agency composition",
+    url: "https://aerosiq.vercel.app/",
   },
  
   
